@@ -144,7 +144,7 @@ export default class CorrectName extends Vue {
   readonly correctionNameOptions: Array<CorrectNameOptionIF> = [
     {
       id: CorrectNameOptions.CORRECT_AML_ADOPT,
-      title: 'Adopt from one of the amalgamating businesses',
+      title: 'Adopt from one of the amalgamating companies',
       description: null, // 'You can choose the name of the resulting business in one of the following ways:',
       component: CorrectAmlAdopt
     },

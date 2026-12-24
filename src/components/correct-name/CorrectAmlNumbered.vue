@@ -35,7 +35,7 @@ export default class CorrectAmlNumbered extends Vue {
   formValid = false // initially invalid
 
   readonly label = 'The resulting company name will be the incorporation number followed ' +
-    'by a suffix. The suffix will reflect the type of resulting business type.'
+    'by a suffix. The suffix will reflect the type of resulting company.'
 
   /**
    * The business' numbered name.
