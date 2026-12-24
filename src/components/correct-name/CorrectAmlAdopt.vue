@@ -31,8 +31,8 @@
       class="rounded-0 ma-0"
     >
       <div class="px-7 py-5">
-        You will be able to adopt a name from the businesses in the list that have
-        the same business type as the resulting business.
+        You will be able to adopt a name from the companies in the list that have
+        the same company type as the resulting company.
       </div>
     </v-card>
   </v-form>
